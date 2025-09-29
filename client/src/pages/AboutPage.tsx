@@ -30,32 +30,32 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Lackawanna County Golf Carts founded in Scranton" },
+    { year: "2008", event: "Kent Golf Carts founded in Dover" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Lackawanna County municipalities" },
+    { year: "2013", event: "Expanded to serve all Kent County municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened service center in Dunmore" },
-    { year: "2024", event: "Reached 750+ satisfied customers across Pennsylvania" }
+    { year: "2019", event: "Opened service center in Dover" },
+    { year: "2024", event: "Reached 750+ satisfied customers across Delaware" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Lackawanna County Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Lackawanna County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://lackawannagolfcarts.com/about"
+        title="About Kent Golf Carts - Premier Golf Cart Dealership Since 2008"
+        description="Learn about Kent Golf Carts, Delaware's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        keywords="about Kent Golf Carts, golf cart dealership Delaware, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://kentgolfcarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Lackawanna County Golf Carts",
-          description: "Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://lackawannagolfcarts.com/about",
+          title: "About Kent Golf Carts",
+          description: "Learn about Kent Golf Carts, Delaware's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          url: "https://kentgolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://lackawannagolfcarts.com/" },
-            { name: "About", url: "https://lackawannagolfcarts.com/about" }
+            { name: "Home", url: "https://kentgolfcarts.com/" },
+            { name: "About", url: "https://kentgolfcarts.com/about" }
           ],
           people: [
             {
@@ -84,7 +84,7 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Lackawanna County Golf Carts
+            About Kent Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Since 2008, we've been Lackawanna County's premier destination for premium golf carts, 

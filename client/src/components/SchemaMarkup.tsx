@@ -40,8 +40,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.8473,
-      "longitude": -75.7413
+      "latitude": 39.1573,
+      "longitude": -75.5277
     },
     "geoRadius": "50000"
   },
@@ -85,12 +85,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://lackawannagolfcarts.com/#localbusiness",
-  "name": "Lehigh County Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Lehigh County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://kentgolfcarts.com/#localbusiness",
+  "name": "Kent Golf Carts",
+  "description": "Premier golf cart dealer serving all Kent County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://kentgolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@kentgolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -100,22 +100,18 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Lehigh County"
+    "addressLocality": "Kent County"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 40.6023,
-    "longitude": -75.4714
+    "latitude": 39.1573,
+    "longitude": -75.5277
   },
   "areaServed": [
-    "Allentown", "Bethlehem", "Emmaus", "Macungie", "Catasauqua", "Coopersburg",
-    "Fountain Hill", "Alburtis", "Slatington", "Coplay", "Lower Macungie Township",
-    "South Whitehall Township", "Upper Macungie Township", "Whitehall Township",
-    "Salisbury Township", "North Whitehall Township", "Upper Saucon Township",
-    "Lower Milford Township", "Lynn Township", "Heidelberg Township", "Washington Township",
-    "Weisenberg Township", "Lowhill Township", "Upper Saucon Township"
+    "Camden", "Wyoming", "Cheswold", "Clayton", "Dover", "Felton", "Frederica", 
+    "Harrington", "Hartly", "Houston", "Kenton", "Magnolia", "Marydel", "Smyrna", "Viola", "Woodside"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -144,15 +140,15 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://lackawannagolfcarts.com/#website",
-  "name": "Lehigh County Golf Carts",
-  "description": "Official website for Lehigh County Golf Carts - Pennsylvania's premier electric golf cart dealer",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://kentgolfcarts.com/#website",
+  "name": "Kent Golf Carts",
+  "description": "Official website for Kent Golf Carts - Delaware's premier electric golf cart dealer",
+  "url": "https://kentgolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://lackawannagolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://kentgolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
@@ -176,7 +172,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://lackawannagolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://kentgolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -184,7 +180,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://lackawannagolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://kentgolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -194,7 +190,7 @@ export const generateProductSchema = (vehicle: any) => ({
       "@type": "Organization",
       "name": "Kent Golf Carts",
       "telephone": "1-844-844-6638",
-      "email": "info@lackawannagolfcarts.com"
+      "email": "info@kentgolfcarts.com"
     },
     "url": `https://kentgolfcarts.com/vehicles/${vehicle.id}`
   },
@@ -237,14 +233,14 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Lehigh County, Pennsylvania",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Kent County, Delaware",
   "provider": {
     "@type": "LocalBusiness",
     "name": "Kent Golf Carts"
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "Delaware"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -325,7 +321,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "info@kentgolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -347,10 +343,10 @@ export const generateTownPageSchema = (townName: string) => ({
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Lehigh County",
+        "name": "Kent County",
         "containedInPlace": {
           "@type": "State",
-          "name": "Pennsylvania"
+          "name": "Delaware"
         }
       }
     }
@@ -362,13 +358,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://lackawannagolfcarts.com"
+        "item": "https://kentgolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://lackawannagolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://kentgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }
