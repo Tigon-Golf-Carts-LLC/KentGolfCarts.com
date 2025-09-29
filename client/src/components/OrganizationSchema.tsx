@@ -9,19 +9,19 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "Kent Golf Carts",
+      "description": "Premier golf cart dealership in Kent County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Dover, Smyrna, Camden, and all Kent County towns.",
+      "url": "https://kentgolfcarts.com",
+      "logo": "https://kentgolfcarts.com/attached_assets/KENT GOLF CARTS_1759155107626.png",
+      "image": "https://kentgolfcarts.com/attached_assets/KENT GOLF CARTS_1759155107626.png",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@kentgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
+        "addressLocality": "Dover",
         "addressRegion": "DE",
-        "postalCode": "19971",
+        "postalCode": "19901",
         "addressCountry": "US"
       },
       "geo": {
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Sussex County, Delaware"
+        "name": "Kent County, Delaware"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

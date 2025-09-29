@@ -22,8 +22,8 @@ export default function LocationSchema({
       "name": `Kent Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Kent County Delaware. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://kentgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://kentgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
-      "image": "https://kentgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+      "logo": "https://kentgolfcarts.com/attached_assets/KENT GOLF CARTS_1759155107626.png",
+      "image": "https://kentgolfcarts.com/attached_assets/KENT GOLF CARTS_1759155107626.png",
       "telephone": "1-844-844-6638",
       "email": "info@kentgolfcarts.com",
       "address": {
