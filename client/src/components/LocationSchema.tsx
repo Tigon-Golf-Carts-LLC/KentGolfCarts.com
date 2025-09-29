@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 interface LocationSchemaProps {
   municipalityName: string;
-  municipalityType: 'Town' | 'City' | 'Village';
+  municipalityType: 'Town' | 'City' | 'Village' | 'Borough' | 'Township';
   pageType?: 'location' | 'rental';
   latitude?: string;
   longitude?: string;
