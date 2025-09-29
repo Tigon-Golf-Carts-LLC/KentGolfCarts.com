@@ -10,8 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { DELAWARE_MUNICIPALITIES_LIST, type Municipality } from "@/data/allDelawareMunicipalities";
-import { DELAWARE_COUNTIES } from "@/data/delawareCounties";
+import { KENT_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/kentCountyMunicipalities";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -28,28 +27,28 @@ export default function HomePage() {
         autoGenerate={true}
         pageType="home"
         pageName="home"
-        h1Text="Delaware Golf Carts - Statewide Premier Dealership"
-        canonicalUrl="https://delawaregolfcarts.com/"
+        h1Text="Kent Golf Carts - Kent County Premier Dealership"
+        canonicalUrl="https://kentgolfcarts.com/"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Delaware Golf Carts - Premier Electric Golf Cart Dealership in Delaware",
-          description: "Discover premium electric golf carts from Denago and Evolution at Delaware Golf Carts. Expert sales, service, rentals, and financing throughout all Delaware counties.",
-          url: "https://delawaregolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://delawaregolfcarts.com/" }],
+          title: "Kent Golf Carts - Premier Electric Golf Cart Dealership in Kent Delaware",
+          description: "Discover premium electric golf carts from Denago and Evolution at Kent Golf Carts. Expert sales, service, rentals, and financing throughout Kent County, Delaware.",
+          url: "https://kentgolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://kentgolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Delaware Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
+              reviewBody: "Excellent service and quality golf carts. The team at Kent Golf Carts helped me find the perfect cart for my needs in Dover.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Delaware.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Kent County.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -70,11 +69,10 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Delaware Golf Carts - Statewide Premier Dealership
+                Kent Golf Carts - Kent County Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Delaware counties with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Wilmington to Rehoboth Beach. 
-                Serving New Castle, Kent, and Sussex Counties with all Delaware towns, cities, and communities including Wilmington, Dover, and Rehoboth Beach.
+                Serving Kent County, Delaware with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions throughout all Kent County towns including Dover, Camden, Smyrna, and all municipalities.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -104,7 +102,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Delaware Golf Carts?
+            Why Choose Kent Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -159,7 +157,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Delaware Golf Carts - Top Golf Cart and LSV Brands
+            Kent Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -333,16 +331,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Rehoboth Golf Carts Section */}
+      {/* About Kent Golf Carts Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Rehoboth Golf Carts
+                About Kent Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Sussex County and surrounding Delaware areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Kent County, Delaware and surrounding areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -372,7 +370,7 @@ export default function HomePage() {
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Sussex County, DE Map"
+                  title="Kent County, DE Map"
                 />
               </div>
             </div>
@@ -384,14 +382,14 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Delaware Municipality
+            Golf Carts for Every Kent County Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout New Castle, Kent, and Sussex Counties
+            Professional golf cart services delivered to your town or city throughout Kent County, Delaware
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Lackawanna County Municipality List - dynamically generated */}
-            {DELAWARE_MUNICIPALITIES_LIST.slice(0, 24).map((municipality: Municipality) => (
+            {/* Complete Kent County Municipality List - dynamically generated */}
+            {KENT_COUNTY_MUNICIPALITIES.map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -405,7 +403,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {DELAWARE_MUNICIPALITIES_LIST.length} Delaware municipalities! Professional golf cart sales, service, and rentals delivered throughout all three Delaware counties.
+            Serving all {KENT_COUNTY_MUNICIPALITIES.length} Kent County municipalities! Professional golf cart sales, service, and rentals delivered throughout Kent County, Delaware.
           </p>
         </div>
       </section>
@@ -420,32 +418,18 @@ export default function HomePage() {
             Contact us today for personalized service and expert advice
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">New Castle County</h3>
-              <p className="text-sm text-gray-600 mb-2">Wilmington, Newark, Middletown and all municipalities</p>
-              <p className="text-theme-orange font-semibold">Northern Delaware</p>
-            </div>
-            
+          <div className="grid grid-cols-1 gap-6 mb-12 max-w-lg mx-auto">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Kent County</h3>
-              <p className="text-sm text-gray-600 mb-2">Dover, Milford, and all central Delaware towns</p>
+              <p className="text-sm text-gray-600 mb-2">Dover, Camden, Smyrna, Wyoming, and all Kent County towns</p>
               <p className="text-theme-orange font-semibold">Central Delaware</p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Sussex County</h3>
-              <p className="text-sm text-gray-600 mb-2">Rehoboth Beach, Georgetown, and coastal communities</p>
-              <p className="text-theme-orange font-semibold">Southern Delaware</p>
             </div>
           </div>
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Sussex County, Delaware</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Kent County, Delaware</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
               <Link href="/contact">

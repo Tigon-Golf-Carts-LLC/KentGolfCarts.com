@@ -14,7 +14,7 @@ export default function EvolutionD5Ranger6Plus() {
         pageType="vehicle"
         pageName="vehicle"
         h1Text="EVOLUTION D5 RANGER 6 PLUS"
-        canonicalUrl="https://delawaregolfcarts.com/vehicle/evolution-d5-ranger-6-plus"
+        canonicalUrl="https://kentgolfcarts.com/vehicle/evolution-d5-ranger-6-plus"
         ogType="product"
       />
       

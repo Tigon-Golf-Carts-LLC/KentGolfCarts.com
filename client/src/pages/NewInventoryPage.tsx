@@ -50,7 +50,7 @@ export default function NewInventoryPage() {
         pageType="inventory"
         pageName="inventory"
         h1Text="Golf Cart Inventory"
-        canonicalUrl="https://delawaregolfcarts.com/inventory"
+        canonicalUrl="https://kentgolfcarts.com/inventory"
         ogType="website"
       />
       

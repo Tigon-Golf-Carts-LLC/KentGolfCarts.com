@@ -114,7 +114,7 @@ export default function FinancingPage() {
         pageType="financing"
         pageName="financing"
         h1Text="Apply For Street Legal LSV, NEV & Golf Cart Financing"
-        canonicalUrl="https://delawaregolfcarts.com/financing"
+        canonicalUrl="https://kentgolfcarts.com/financing"
         ogType="website"
       />
 
@@ -129,7 +129,7 @@ export default function FinancingPage() {
               Apply For Street Legal LSV, NEV &<br />Golf Cart Financing
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
-              At Delaware Golf Carts, we understand that financing your purchase is an important aspect of the buying process. 
+              At Kent Golf Carts, we understand that financing your purchase is an important aspect of the buying process. 
               That's why we offer flexible financing options to suit every budget.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

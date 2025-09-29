@@ -6,7 +6,7 @@ import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 import { generateSimpleDelawareMapsEmbed } from "@/utils/delawareGoogleMaps";
-import type { Municipality } from "@/data/sussexCountyMunicipalities";
+import type { Municipality } from "@/data/kentCountyMunicipalities";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -52,7 +52,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
         pageName="locations"
         h1Text={`${name} Golf Carts`}
         townName={name}
-        canonicalUrl={`https://delawaregolfcarts.com${municipality.url}`}
+        canonicalUrl={`https://kentgolfcarts.com${municipality.url}`}
         ogType="website"
       />
 
@@ -71,7 +71,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Delaware. Your trusted Delaware golf cart specialists.
+              in {name}, Kent County Delaware. Your trusted Kent County golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -154,7 +154,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@kentgolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">

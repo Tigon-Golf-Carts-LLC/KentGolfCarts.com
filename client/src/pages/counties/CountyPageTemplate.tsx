@@ -5,8 +5,15 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight, Users } fr
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import type { County } from "@/data/delawareCounties";
-import type { Municipality } from "@/data/allDelawareMunicipalities";
+import type { Municipality } from "@/data/kentCountyMunicipalities";
+
+interface County {
+  name: string;
+  slug: string;
+  seat: string;
+  description: string;
+  url: string;
+}
 
 interface CountyPageProps {
   county: County;
@@ -54,7 +61,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
         pageName="counties"
         h1Text={`${name} Golf Carts`}
         townName={name}
-        canonicalUrl={`https://delawaregolfcarts.com${county.url}`}
+        canonicalUrl={`https://kentgolfcarts.com${county.url}`}
         ogType="website"
       />
 

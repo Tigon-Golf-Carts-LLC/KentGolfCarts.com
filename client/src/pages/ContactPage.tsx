@@ -74,31 +74,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Delaware Golf Carts - Main Location",
-      value: "123 Golf Cart Lane, Delaware 19971",
+      label: "Kent Golf Carts - Main Location",
+      value: "123 Golf Cart Lane, Dover, DE 19901",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
-      label: "Delaware Statewide Service Area",
-      value: "Serving all Delaware counties and municipalities",
+      label: "Kent County Service Area",
+      value: "Serving all Kent County municipalities",
       phone: "1-844-844-6638",
     },
     {
       icon: Phone,
-      label: "Delaware Main Line",
+      label: "Kent County Main Line",
       value: "1-844-844-6638",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@delawaregolfcarts.com",
+      value: "info@kentgolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "delawaregolfcarts.com",
-      link: "https://delawaregolfcarts.com",
+      value: "kentgolfcarts.com",
+      link: "https://kentgolfcarts.com",
     },
   ];
 
@@ -114,8 +114,8 @@ export default function ContactPage() {
         autoGenerate={true}
         pageType="contact"
         pageName="contact"
-        h1Text="Contact Delaware Golf Carts"
-        canonicalUrl="https://delawaregolfcarts.com/contact"
+        h1Text="Contact Kent Golf Carts"
+        canonicalUrl="https://kentgolfcarts.com/contact"
         ogType="website"
       />
 
@@ -124,11 +124,11 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Delaware Golf Carts
+              Contact Kent Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout all Delaware counties. 
-              Serving from Wilmington to Rehoboth Beach. Call us today.
+              Get in touch with our team for sales, service, and support throughout Kent County, Delaware. 
+              Serving Dover, Camden, Smyrna, and all Kent County municipalities. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -137,7 +137,7 @@ export default function ContactPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <a href="mailto:info@delawaregolfcarts.com">
+              <a href="mailto:info@kentgolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us

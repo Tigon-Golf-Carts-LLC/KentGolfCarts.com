@@ -53,9 +53,9 @@ export default function SEOHead({
   }
   
   // Use generated SEO or fallback to legacy props
-  const title = finalSEO?.title || legacyTitle || "Delaware Golf Carts - Premier Electric Golf Cart Dealership";
-  const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from Delaware's premier dealership with expert sales, service, and rentals statewide. Call 1-844-844-6638.";
-  const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
+  const title = finalSEO?.title || legacyTitle || "Kent Golf Carts - Premier Electric Golf Cart Dealership";
+  const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from Kent County's premier dealership with expert sales, service, and rentals throughout Kent County, Delaware. Call 1-844-844-6638.";
+  const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Kent County Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
   const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
   const ogImageWidth = finalSEO?.ogImageWidth || 1200;
   const ogImageHeight = finalSEO?.ogImageHeight || 630;
@@ -137,10 +137,10 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://delawaregolfcarts.com${ogImage}`);
+    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://kentgolfcarts.com${ogImage}`);
     updateOGTag("og:image:width", ogImageWidth.toString());
     updateOGTag("og:image:height", ogImageHeight.toString());
-    updateOGTag("og:site_name", "Delaware Golf Carts");
+    updateOGTag("og:site_name", "Kent Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -162,16 +162,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://delawaregolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@delawaregolfcarts");
-    updateTwitterTag("twitter:creator", "@delawaregolfcarts");
+    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://kentgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@kentgolfcarts");
+    updateTwitterTag("twitter:creator", "@kentgolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Delaware Golf Carts - ${townName}`,
+        "name": `Kent Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -180,10 +180,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@delawaregolfcarts.com",
+        "email": "info@kentgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
-        "image": `https://delawaregolfcarts.com${ogImage}`,
+        "logo": "https://kentgolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
+        "image": `https://kentgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
@@ -243,8 +243,8 @@ export default function SEOHead({
         },
         "priceRange": "$$",
         "sameAs": [
-          "https://www.facebook.com/delawaregolfcarts/",
-          "https://www.pinterest.com/delawaregolfcarts/"
+          "https://www.facebook.com/kentgolfcarts/",
+          "https://www.pinterest.com/kentgolfcarts/"
         ]
       };
 

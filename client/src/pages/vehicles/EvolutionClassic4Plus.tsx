@@ -15,7 +15,7 @@ export default function EvolutionClassic4Plus() {
         pageType="vehicle"
         pageName="vehicle"
         h1Text="EVOLUTION CLASSIC 4 PLUS"
-        canonicalUrl="https://delawaregolfcarts.com/vehicle/evolution-classic-4-plus"
+        canonicalUrl="https://kentgolfcarts.com/vehicle/evolution-classic-4-plus"
         ogType="product"
       />
       

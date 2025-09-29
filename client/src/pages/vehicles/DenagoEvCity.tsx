@@ -16,7 +16,7 @@ export default function DenagoEvCity() {
         pageType="vehicle"
         pageName="vehicle"
         h1Text="DENAGO EV CITY"
-        canonicalUrl="https://delawaregolfcarts.com/vehicle/denago-ev-city"
+        canonicalUrl="https://kentgolfcarts.com/vehicle/denago-ev-city"
         ogType="product"
       />
       <VehicleSchema 
@@ -24,7 +24,7 @@ export default function DenagoEvCity() {
         brand="DENAGO"
         image="DENAGONEVCITY_1751893047472_1753135231313.jpg"
         description="Discover the EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use."
-        url="https://lackawannagolfcarts.com/vehicle/denago-ev-city"
+        url="https://kentgolfcarts.com/vehicle/denago-ev-city"
         features={["Street Legal NEV Certified", "40-50 mile range", "25 mph top speed", "4 passenger seating", "Urban mobility design"]}
       />
       
