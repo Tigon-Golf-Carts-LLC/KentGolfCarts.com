@@ -5,7 +5,7 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { KENT_COUNTY_MUNICIPALITIES } from "@/data/kentCountyMunicipalities";
+import { SUSSEX_COUNTY_MUNICIPALITIES } from "@/data/sussexCountyMunicipalities";
 
 export default function ShowroomPage() {
   const locations = [
@@ -39,10 +39,10 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Kent Golf Carts Showroom | Premier Kent County Golf Cart Dealer"
-        description="Visit Kent Golf Carts, Kent County's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Kent County municipalities from Dover to Camden."
-        keywords="Kent golf carts showroom, golf cart dealership Kent County Delaware, DENAGO EVOLUTION Kent County, Delaware golf cart sales, Dover Camden"
-        canonicalUrl="https://kentgolfcarts.com/showroom"
+        title="Rehoboth Golf Carts Showroom | Premier Delaware Golf Cart Dealer"
+        description="Visit Rehoboth Golf Carts, Delaware's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Sussex County municipalities from Rehoboth Beach to Seaford."
+        keywords="Rehoboth golf carts showroom, golf cart dealership Delaware, DENAGO EVOLUTION Sussex County, Delaware golf cart sales, Rehoboth Beach"
+        canonicalUrl="https://rehobothgolfcarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
         ogType="website"
       />
@@ -51,11 +51,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Kent Golf Carts Delaware Showroom
+            Rehoboth Golf Carts Delaware Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our premier Delaware showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
-            Serving all Kent County municipalities from Dover to Camden and Smyrna to Wyoming.
+            Serving all Sussex County municipalities from Rehoboth Beach to Seaford.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -235,11 +235,11 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout all Kent County municipalities and surrounding Delaware areas
+            We proudly serve customers throughout all Sussex County municipalities and surrounding Delaware areas
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 text-gray-700">
-            {KENT_COUNTY_MUNICIPALITIES.map((municipality, index) => (
+            {SUSSEX_COUNTY_MUNICIPALITIES.map((municipality, index) => (
               <Link key={index} href={municipality.url}>
                 <div className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-gray-200 hover:border-theme-orange">
                   <div className="font-medium text-theme-primary hover:text-theme-orange transition-colors">
@@ -255,7 +255,7 @@ export default function ShowroomPage() {
 
           <div className="mt-8 text-center">
             <p className="text-gray-600 mb-4">
-              Serving all of Kent County including towns, cities, and surrounding Delaware communities
+              Serving all of Sussex County including towns, cities, and surrounding Delaware communities
             </p>
             <Link href="/contact">
               <Button className="bg-theme-orange hover:bg-orange-600 text-white">

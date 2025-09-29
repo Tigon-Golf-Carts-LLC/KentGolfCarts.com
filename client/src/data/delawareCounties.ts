@@ -29,5 +29,14 @@ export const DELAWARE_COUNTIES: County[] = [
     population: 181851,
     description: 'Central Delaware county, home to Dover, the state capital',
     coordinates: { lat: 39.1573, lng: -75.5277 }
+  },
+  {
+    name: 'Sussex County',
+    slug: 'sussex-county',
+    seat: 'Georgetown',
+    url: '/sussex-county-golf-carts', 
+    population: 237378,
+    description: 'Southern Delaware county, known for beaches and coastal communities',
+    coordinates: { lat: 38.6901, lng: -75.3855 }
   }
 ];
