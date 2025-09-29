@@ -30,7 +30,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
     {
       icon: <Truck className="w-6 h-6" />,
       title: "Free Local Delivery",
-      description: `Complimentary delivery service throughout ${name} and surrounding areas`
+      description: `Complimentary delivery service throughout ${name} and Kent County, Delaware`
     },
     {
       icon: <Shield className="w-6 h-6" />,
@@ -97,7 +97,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Golf Cart Services in {name}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Comprehensive golf cart solutions for residents and businesses in {name}, Delaware. 
+                Comprehensive golf cart solutions for residents and businesses in {name}, Kent County Delaware. 
                 From sales to service, we're your local Delaware golf cart experts.
               </p>
             </div>
@@ -168,7 +168,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Delaware</p>
+                        <p className="text-gray-600">{name} & Kent County, Delaware</p>
                       </div>
                     </div>
                   </div>
@@ -186,7 +186,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Delaware
+                We serve {name} and all surrounding areas in Kent County, Delaware
               </p>
             </div>
             
@@ -202,7 +202,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Primary Service Location</p>
-                          <p className="text-gray-600">{name}, Delaware</p>
+                          <p className="text-gray-600">{name}, Kent County Delaware</p>
                         </div>
                       </div>
                       <div className="flex items-center">
@@ -216,7 +216,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">All of Kent County, Delaware</p>
                         </div>
                       </div>
                     </div>
@@ -233,7 +233,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, Kent County Delaware - Kent Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -247,8 +247,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact Kent Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of Kent County, Delaware.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">

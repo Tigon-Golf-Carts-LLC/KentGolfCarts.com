@@ -106,7 +106,7 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/lehighgolfcarts",
+        "https://www.facebook.com/KentGolfCarts/",
         "https://twitter.com/lehighgolfcarts",
         "https://www.instagram.com/lehighgolfcarts"
       ],

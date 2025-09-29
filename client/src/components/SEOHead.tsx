@@ -243,7 +243,7 @@ export default function SEOHead({
         },
         "priceRange": "$$",
         "sameAs": [
-          "https://www.facebook.com/kentgolfcarts/",
+          "https://www.facebook.com/KentGolfCarts/",
           "https://www.pinterest.com/kentgolfcarts/"
         ]
       };

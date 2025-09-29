@@ -203,7 +203,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
               Ready to Find Your Perfect Golf Cart in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert advice and premium service
+              Contact Kent Golf Carts today for expert advice and premium service
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">

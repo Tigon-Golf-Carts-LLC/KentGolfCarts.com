@@ -37,7 +37,7 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/carbongolfcarts",
+        "https://www.facebook.com/KentGolfCarts/",
         "https://twitter.com/carbongolfcarts",
         "https://www.instagram.com/carbongolfcarts"
       ]
