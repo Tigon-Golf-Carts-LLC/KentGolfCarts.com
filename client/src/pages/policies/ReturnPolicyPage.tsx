@@ -5,9 +5,9 @@ export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
-        keywords="return policy, golf cart returns, Lackawanna County golf carts, refund policy Pennsylvania"
+        title="Return Policy | Kent Golf Carts"
+        description="Learn about Kent Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
+        keywords="return policy, golf cart returns, Kent golf carts, refund policy Delaware"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function ReturnPolicyPage() {
             Return Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Learn about our return policy for golf carts, parts, and accessories purchased from Lackawanna County Golf Carts.
+            Learn about our return policy for golf carts, parts, and accessories purchased from Kent Golf Carts.
           </p>
         </div>
       </section>
@@ -33,9 +33,9 @@ export default function ReturnPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">General Return Policy</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we strive for complete customer satisfaction. This return policy 
+                At Kent Golf Carts, we strive for complete customer satisfaction. This return policy 
                 outlines the conditions and procedures for returns on golf carts, parts, and accessories 
-                purchased from our Pennsylvania locations.
+                purchased from our Delaware locations.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Golf Cart Returns</h2>

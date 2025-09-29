@@ -87,9 +87,9 @@ export default function AboutPage() {
             About Kent Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Lackawanna County's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all 39 municipalities 
-            across northeastern Pennsylvania with pride and professionalism.
+            Since 2008, we've been Kent County's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all 15 municipalities 
+            across Kent County, Delaware with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -109,12 +109,12 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2008 in Lackawanna County, Pennsylvania, Lackawanna County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout northeastern Pennsylvania.
+                Founded in 2008 in Kent County, Delaware, Kent Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Kent County, Delaware.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Lackawanna County is home to the vibrant city of Scranton, along with thriving communities like 
-                Dunmore, Carbondale, and Clarks Summit. Our location in the heart of northeastern Pennsylvania drives our commitment to excellence 
+                Kent County is home to the capital city of Dover, along with thriving communities like 
+                Camden, Wyoming, and Smyrna. Our location in the heart of Delaware drives our commitment to excellence 
                 and serves the outdoor recreation and residential communities throughout the area.
               </p>
               <p className="text-lg text-gray-600 mb-6">
@@ -123,8 +123,8 @@ export default function AboutPage() {
                 combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Lackawanna County's 39 municipalities, from Scranton 
-                to Carbondale, from Dunmore to Archbald, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve the diverse communities across Kent County's municipalities, from Dover 
+                to Camden, from Wyoming to Smyrna, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -142,7 +142,7 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">39</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">15</div>
                     <div className="text-gray-700">Municipalities Served</div>
                   </div>
                   <div>
@@ -325,7 +325,7 @@ export default function AboutPage() {
             Ready to Join Our Family?
           </h2>
           <p className="text-xl mb-8">
-            Experience the Lackawanna County Golf Carts difference in the Pocono Mountains
+            Experience the Kent Golf Carts difference in the First State
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
