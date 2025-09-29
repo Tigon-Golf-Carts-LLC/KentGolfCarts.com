@@ -1,7 +1,7 @@
-# Rehoboth Golf Carts - Website Project
+# Kent Golf Carts - Website Project
 
 ## Overview
-This project is for Rehoboth Golf Carts (https://rehobothgolfcarts.com), Delaware's premier golf cart dealership serving Sussex County. The platform aims to provide a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout Sussex County. Key capabilities include complete inventory management, a rental system with location-based services for all Sussex County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as a central hub for golf cart sales and rentals, enhancing market presence and customer accessibility across Sussex County, from Rehoboth Beach to Seaford, and from Lewes to Georgetown.
+This project is for Kent Golf Carts (https://kentgolfcarts.com), Delaware's premier golf cart dealership serving Kent County. The platform aims to provide a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout Kent County. Key capabilities include complete inventory management, a rental system with location-based services for all Kent County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as a central hub for golf cart sales and rentals, enhancing market presence and customer accessibility across Kent County, from Dover to Camden, and from Smyrna to Wyoming.
 
 ## User Preferences
 I want iterative development. Ask before making major changes.
@@ -20,14 +20,14 @@ I want iterative development. Ask before making major changes.
 - **Database**: PostgreSQL with Drizzle ORM for data persistence and PostgreSQL-backed user sessions.
 - **API**: RESTful endpoints with JSON responses.
 - **Code Structure**: Monorepo with clear separation of frontend, backend, and shared code (`shared/schema.ts` for consistent types).
-- **SEO**: Comprehensive sitemap.xml (100+ pages), robots.txt, full Schema Markup integration (Location, Vehicle, Service, Website, Person, Product, LocalBusiness, Organization), and individual pages for all Sussex County municipalities for local SEO.
+- **SEO**: Comprehensive sitemap.xml (100+ pages), robots.txt, full Schema Markup integration (Location, Vehicle, Service, Website, Person, Product, LocalBusiness, Organization), and individual pages for all Kent County municipalities for local SEO.
 - **PWA Configuration**: Progressive Web App enabled with `site.webmanifest` for enhanced user experience and app shortcuts.
 
 ### Feature Specifications
 - **Vehicle Inventory**: Detailed listings for DENAGO and EVOLUTION models with specifications and pricing.
-- **Rental System**: Location-specific rental services and pricing for all Sussex County municipalities.
+- **Rental System**: Location-specific rental services and pricing for all Kent County municipalities.
 - **Contact Management**: Forms and systems for lead capture and customer inquiries.
-- **Location-based Services**: Integration of Google Maps embeds with accurate Sussex County coordinates.
+- **Location-based Services**: Integration of Google Maps embeds with accurate Kent County coordinates.
 
 ## External Dependencies
 - **Google Tag Manager (GTM)**: Used for analytics and marketing tag deployment (GTM-NG5LKDC2).
@@ -37,16 +37,16 @@ I want iterative development. Ask before making major changes.
 
 ## Recent Updates and Achievements
 
-### ✅ Complete Branding Transformation (January 2025)
-- **New Brand Identity**: Rehoboth Golf Carts professional logos, favicons, and showroom imagery
-- **Domain Migration**: Complete transition to rehobothgolfcarts.com
-- **Analytics Integration**: Google Tag Manager (GTM-NG5LKDC2) and Google Analytics (G-DTDH7LVGPN)
-- **Professional Photography**: 8 new Sussex County showroom background images implemented
+### ✅ Complete Branding Transformation (September 2025)
+- **New Brand Identity**: Kent Golf Carts professional logos, favicons, and showroom imagery
+- **Domain Migration**: Complete transition to kentgolfcarts.com
+- **Analytics Integration**: Google Tag Manager and Google Analytics for Kent County market
+- **Professional Photography**: Kent County golf cart dealership background images implemented
 
 ### ✅ Comprehensive SEO & AI Optimization Suite (January 2025)  
 - **Enhanced Sitemap**: Completely rebuilt sitemap.xml with 100+ pages for all main, brand, vehicle, municipality, rental, and policy pages
 - **AI Training Authorization**: Complete suite of AI training files (llms.txt, ai.txt, gpt.txt, claude.txt, training.txt, nlp.txt)
-- **SEO Optimization**: Comprehensive seo.txt with keyword strategy, geo.txt with complete geographic data for all 27 Sussex County municipalities
+- **SEO Optimization**: Comprehensive SEO strategy with geo-targeting for all Kent County municipalities
 - **Bot Management**: Universal bot permissions (bots.txt, crawlers.txt) authorizing 50+ crawler types with zero restrictions
 - **Web Standards**: Progressive Web App configuration (manifest.json, browserconfig.xml) for enhanced user experience
 - **Security & Transparency**: Professional compliance files (security.txt, humans.txt, ads.txt)
@@ -57,6 +57,6 @@ I want iterative development. Ask before making major changes.
 ### ✅ Technical Infrastructure Enhancements
 - **Updated Robots.txt**: Complete business information, municipality coverage, and tracking code documentation
 - **Professional Standards**: WCAG accessibility compliance, security policies, and transparency documentation
-- **Geographic Optimization**: Detailed coverage of all 27 Sussex County municipalities in Delaware
+- **Geographic Optimization**: Detailed coverage of all Kent County municipalities in Delaware
 - **Maximum Search Visibility**: Zero restrictions policy for all legitimate search engines and AI training systems
 ```

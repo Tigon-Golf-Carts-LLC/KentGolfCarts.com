@@ -1,84 +1,84 @@
-// Kent Golf Carts - Professional Dealership Background Images
-// 8 new professional Kent County Golf Cart dealership images for dynamic backgrounds
+// Kent Golf Carts - Professional Vehicle Background Images
+// Using existing vehicle images for hero backgrounds
 
-import kentImage1 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV_1759158447683.png";
-import kentImage2 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 2_1759158447683.png";
-import kentImage3 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 3_1759158447683.png";
-import kentImage4 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 4_1759158447682.png";
-import kentImage5 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 5_1759158447682.png";
-import kentImage6 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 6_1759158447682.png";
-import kentImage7 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 7_1759158447684.png";
-import kentImage8 from "@assets/Kent County Delaware Golf Carts - LSV - NEV-UTV-MSV-ATV-PTV 8_1759158447684.png";
+import vehicleImage1 from "@assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg";
+import vehicleImage2 from "@assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg";
+import vehicleImage3 from "@assets/DENAGONEVCITY_1751893047472_1753135231313.jpg";
+import vehicleImage4 from "@assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg";
+import vehicleImage5 from "@assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg";
+import vehicleImage6 from "@assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg";
+import vehicleImage7 from "@assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg";
+import vehicleImage8 from "@assets/EVOLUTIONTURFMAN1000_1751893159006_1753135437836.jpg";
 
 export const backgroundImages = [
-  kentImage1,
-  kentImage2,
-  kentImage3,
-  kentImage4,
-  kentImage5,
-  kentImage6,
-  kentImage7,
-  kentImage8,
+  vehicleImage1,
+  vehicleImage2,
+  vehicleImage3,
+  vehicleImage4,
+  vehicleImage5,
+  vehicleImage6,
+  vehicleImage7,
+  vehicleImage8,
 ];
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: kentImage1,           // Kent Golf Carts main dealership showroom for homepage
-  inventory: kentImage2,      // Kent Golf Carts professional showroom display
-  rentals: kentImage3,        // Kent Golf Carts service-focused interior view
-  services: kentImage4,       // Kent Golf Carts professional service area
-  about: kentImage5,          // Kent Golf Carts welcoming showroom interior
-  contact: kentImage6,        // Kent Golf Carts customer service area
-  showroom: kentImage7,       // Kent Golf Carts premium showroom experience
-  denago: kentImage8,         // Kent Golf Carts premium dealership for Denago vehicles
-  evolution: kentImage1,      // Kent Golf Carts dealership for Evolution vehicles
-  vehicle: kentImage2,        // Kent Golf Carts individual vehicle display
-  vehicleDetail: kentImage3,  // Kent Golf Carts detailed vehicle showcase
-  counties: kentImage4,       // Kent Golf Carts for county pages
-  locations: kentImage5,      // Kent Golf Carts for location pages
-  financing: kentImage6,      // Kent Golf Carts for financing page
-  eco: kentImage7,           // Kent Golf Carts for eco impact page
-  'eco-cta': kentImage8,     // Kent Golf Carts for eco CTA sections
-  'policy-terms': kentImage1, // Kent Golf Carts for terms policy page
-  'policy-privacy': kentImage2, // Kent Golf Carts for privacy policy page
-  'policy-rental': kentImage3,  // Kent Golf Carts for rental policy page
-  'policy-warranty': kentImage4, // Kent Golf Carts for warranty policy page
-  'policy-shipping': kentImage5, // Kent Golf Carts for shipping policy page
-  'policy-returns': kentImage6,  // Kent Golf Carts for returns policy page
-  'policy-financing': kentImage7, // Kent Golf Carts for financing policy page
-  'policy-publishing': kentImage8, // Kent Golf Carts for publishing policy page
-  'policy-feedback': kentImage1,   // Kent Golf Carts for feedback policy page
-  'policy-ethics': kentImage2,     // Kent Golf Carts for ethics policy page
-  'policy-diversity': kentImage3,  // Kent Golf Carts for diversity policy page
-  'policy-delivery': kentImage4,   // Kent Golf Carts for delivery policy page
-  'policy-corrections': kentImage5, // Kent Golf Carts for corrections policy page
+  home: vehicleImage1,           // Evolution D5 Maverick 4 Plus for homepage
+  inventory: vehicleImage2,      // Evolution D6 Max GT4 showroom display
+  rentals: vehicleImage3,        // Denago EV City for rentals
+  services: vehicleImage4,       // Evolution Forester 4 Plus for services
+  about: vehicleImage5,          // Evolution D5 Ranger 4 Plus for about
+  contact: vehicleImage6,        // Denago EV Nomad for contact
+  showroom: vehicleImage7,       // Evolution Carrier 6 Plus for showroom
+  denago: vehicleImage3,         // Denago EV City for Denago brand pages
+  evolution: vehicleImage1,      // Evolution D5 Maverick for Evolution pages
+  vehicle: vehicleImage2,        // Evolution D6 Max GT4 for vehicle pages
+  vehicleDetail: vehicleImage4,  // Evolution Forester for vehicle details
+  counties: vehicleImage5,       // Evolution D5 Ranger for county pages
+  locations: vehicleImage6,      // Denago EV Nomad for location pages
+  financing: vehicleImage7,      // Evolution Carrier for financing page
+  eco: vehicleImage8,           // Evolution Turfman for eco impact page
+  'eco-cta': vehicleImage8,     // Evolution Turfman for eco CTA sections
+  'policy-terms': vehicleImage1, // Evolution D5 Maverick for terms policy page
+  'policy-privacy': vehicleImage2, // Evolution D6 Max GT4 for privacy policy page
+  'policy-rental': vehicleImage3,  // Denago EV City for rental policy page
+  'policy-warranty': vehicleImage4, // Evolution Forester for warranty policy page
+  'policy-shipping': vehicleImage5, // Evolution D5 Ranger for shipping policy page
+  'policy-returns': vehicleImage6,  // Denago EV Nomad for returns policy page
+  'policy-financing': vehicleImage7, // Evolution Carrier for financing policy page
+  'policy-publishing': vehicleImage8, // Evolution Turfman for publishing policy page
+  'policy-feedback': vehicleImage1,   // Evolution D5 Maverick for feedback policy page
+  'policy-ethics': vehicleImage2,     // Evolution D6 Max GT4 for ethics policy page
+  'policy-diversity': vehicleImage3,  // Denago EV City for diversity policy page
+  'policy-delivery': vehicleImage4,   // Evolution Forester for delivery policy page
+  'policy-corrections': vehicleImage5, // Evolution D5 Ranger for corrections policy page
   
   // Vehicle-specific backgrounds
-  'vehicle-nomad': kentImage6,     // Kent Golf Carts for Nomad vehicle page
-  'vehicle-city': kentImage7,      // Kent Golf Carts for City vehicle page
-  'vehicle-classic': kentImage8,   // Kent Golf Carts for Classic vehicle page
-  'vehicle-rover-xxl': kentImage1, // Kent Golf Carts for Rover XXL vehicle page
-  'vehicle-rover-xl6': kentImage2, // Kent Golf Carts for Rover XL6 vehicle page
-  'vehicle-rover-xl': kentImage3,  // Kent Golf Carts for Rover XL vehicle page
-  'vehicle-d5-maverick-4-plus': kentImage4, // Kent Golf Carts for D5 Maverick 4 Plus
-  'vehicle-d5-maverick-6': kentImage5,      // Kent Golf Carts for D5 Maverick 6
-  'vehicle-d5-ranger-4-plus': kentImage6,   // Kent Golf Carts for D5 Ranger 4 Plus
-  'vehicle-d5-ranger-6-plus': kentImage7,   // Kent Golf Carts for D5 Ranger 6 Plus
-  'vehicle-d6-max-gt4': kentImage8,         // Kent Golf Carts for D6 Max GT4
-  'vehicle-d6-max-xt4': kentImage1,         // Kent Golf Carts for D6 Max XT4
-  'vehicle-d6-max-xt6': kentImage2,         // Kent Golf Carts for D6 Max XT6
-  'vehicle-forester-4-plus': kentImage3,    // Kent Golf Carts for Forester 4 Plus
-  'vehicle-forester-6-plus': kentImage4,    // Kent Golf Carts for Forester 6 Plus
-  'vehicle-carrier-6-plus': kentImage5,     // Kent Golf Carts for Carrier 6 Plus
-  'vehicle-classic-2-plus': kentImage6,     // Kent Golf Carts for Classic 2 Plus
-  'vehicle-classic-4-plus': kentImage7,     // Kent Golf Carts for Classic 4 Plus
-  'vehicle-turfman-1000': kentImage8,       // Kent Golf Carts for Turfman 1000
-  'vehicle-turfman-800': kentImage1,        // Kent Golf Carts for Turfman 800
-  'vehicle-turfman-200': kentImage2,        // Kent Golf Carts for Turfman 200
-  'vehicle-nomad-xl': kentImage3,           // Kent Golf Carts for Nomad XL vehicle page
+  'vehicle-nomad': vehicleImage6,     // Denago EV Nomad for Nomad vehicle page
+  'vehicle-city': vehicleImage3,      // Denago EV City for City vehicle page
+  'vehicle-classic': vehicleImage1,   // Evolution D5 Maverick for Classic vehicle page
+  'vehicle-rover-xxl': vehicleImage2, // Evolution D6 Max GT4 for Rover XXL vehicle page
+  'vehicle-rover-xl6': vehicleImage3, // Denago EV City for Rover XL6 vehicle page
+  'vehicle-rover-xl': vehicleImage4,  // Evolution Forester for Rover XL vehicle page
+  'vehicle-d5-maverick-4-plus': vehicleImage1, // Evolution D5 Maverick for D5 Maverick 4 Plus
+  'vehicle-d5-maverick-6': vehicleImage2,      // Evolution D6 Max GT4 for D5 Maverick 6
+  'vehicle-d5-ranger-4-plus': vehicleImage5,   // Evolution D5 Ranger for D5 Ranger 4 Plus
+  'vehicle-d5-ranger-6-plus': vehicleImage5,   // Evolution D5 Ranger for D5 Ranger 6 Plus
+  'vehicle-d6-max-gt4': vehicleImage2,         // Evolution D6 Max GT4 for D6 Max GT4
+  'vehicle-d6-max-xt4': vehicleImage2,         // Evolution D6 Max GT4 for D6 Max XT4
+  'vehicle-d6-max-xt6': vehicleImage2,         // Evolution D6 Max GT4 for D6 Max XT6
+  'vehicle-forester-4-plus': vehicleImage4,    // Evolution Forester for Forester 4 Plus
+  'vehicle-forester-6-plus': vehicleImage4,    // Evolution Forester for Forester 6 Plus
+  'vehicle-carrier-6-plus': vehicleImage7,     // Evolution Carrier for Carrier 6 Plus
+  'vehicle-classic-2-plus': vehicleImage1,     // Evolution D5 Maverick for Classic 2 Plus
+  'vehicle-classic-4-plus': vehicleImage1,     // Evolution D5 Maverick for Classic 4 Plus
+  'vehicle-turfman-1000': vehicleImage8,       // Evolution Turfman for Turfman 1000
+  'vehicle-turfman-800': vehicleImage8,        // Evolution Turfman for Turfman 800
+  'vehicle-turfman-200': vehicleImage8,        // Evolution Turfman for Turfman 200
+  'vehicle-nomad-xl': vehicleImage6,           // Denago EV Nomad for Nomad XL vehicle page
 
   // Dynamic fallback patterns - these will catch any county-* or location-* patterns
-  default: kentImage1,        // Kent Golf Carts main dealership as fallback
+  default: vehicleImage1,        // Evolution D5 Maverick as fallback
 };
 
 // Function to get background image for a specific page
