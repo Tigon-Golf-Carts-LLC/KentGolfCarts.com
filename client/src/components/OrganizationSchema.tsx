@@ -46,7 +46,14 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
             "itemOffered": {
               "@type": "Product",
               "name": "Denago Electric Golf Carts",
-              "category": "Electric Golf Carts"
+              "category": "Electric Golf Carts",
+              "offers": {
+                "@type": "Offer",
+                "priceCurrency": "USD",
+                "price": "11995",
+                "priceValidUntil": "2025-12-31",
+                "availability": "https://schema.org/InStock"
+              }
             }
           },
           {
@@ -54,7 +61,14 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
             "itemOffered": {
               "@type": "Product",
               "name": "Evolution Electric Golf Carts",
-              "category": "Electric Golf Carts"
+              "category": "Electric Golf Carts",
+              "offers": {
+                "@type": "Offer",
+                "priceCurrency": "USD",
+                "price": "8995",
+                "priceValidUntil": "2025-12-31",
+                "availability": "https://schema.org/InStock"
+              }
             }
           },
           {

@@ -61,7 +61,14 @@ export const generateOrganizationSchema = () => ({
         "@type": "Offer",
         "itemOffered": {
           "@type": "Product",
-          "name": "Electric Golf Carts"
+          "name": "Electric Golf Carts",
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "8995",
+            "priceValidUntil": "2025-12-31",
+            "availability": "https://schema.org/InStock"
+          }
         }
       },
       {
@@ -122,7 +129,14 @@ export const generateLocalBusinessSchema = () => ({
         "itemOffered": {
           "@type": "Product",
           "name": "DENAGO Electric Golf Carts",
-          "brand": "DENAGO"
+          "brand": "DENAGO",
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "11995",
+            "priceValidUntil": "2025-12-31",
+            "availability": "https://schema.org/InStock"
+          }
         }
       },
       {
@@ -130,7 +144,14 @@ export const generateLocalBusinessSchema = () => ({
         "itemOffered": {
           "@type": "Product",
           "name": "EVOLUTION Golf Carts",
-          "brand": "EVOLUTION"
+          "brand": "EVOLUTION",
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "8995",
+            "priceValidUntil": "2025-12-31",
+            "availability": "https://schema.org/InStock"
+          }
         }
       }
     ]
