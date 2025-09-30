@@ -1,14 +1,14 @@
-# ads.txt - Delaware Golf Carts
+# ads.txt - Kent Golf Carts
 # Authorized Digital Sellers Declaration
 
 # ADVERTISING TRANSPARENCY DECLARATION
-# This file identifies authorized digital advertising sellers for delawaregolfcarts.com
+# This file identifies authorized digital advertising sellers for kentgolfcarts.com
 # in compliance with IAB Tech Lab ads.txt standard
 
 # BUSINESS ADVERTISING AUTHORIZATION
-# Company: Rehoboth Golf Carts
+# Company: Kent Golf Carts
 # Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-# Website: https://rehobothgolfcarts.com
+# Website: https://kentgolfcarts.com
 # Contact: 1-844-844-6638
 
 # GOOGLE ADVERTISING PLATFORMS (AUTHORIZED)
@@ -43,11 +43,11 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # BUSINESS CLASSIFICATION FOR ADVERTISING
 # Primary Industry: Automotive - Electric Vehicles
 # Secondary Industry: Recreation - Golf Equipment
-# Geographic Focus: Sussex County, Delaware
+# Geographic Focus: Kent County, Delaware
 # Service Categories: Sales, Service, Rentals, Parts, Financing
 
 # ADVERTISING POLICY STATEMENT
-# Rehoboth Golf Carts maintains strict advertising standards:
+# Kent Golf Carts maintains strict advertising standards:
 # - Honest and accurate product representation
 # - Transparent pricing without hidden fees
 # - Compliance with automotive advertising regulations
@@ -57,7 +57,7 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # AUTHORIZED ADVERTISING CONTENT THEMES
 # - Electric golf cart sales and features
 # - DENAGO and Evolution vehicle specifications
-# - Sussex County delivery and service areas
+# - Kent County delivery and service areas
 # - Delaware LSV regulations and compliance
 # - Environmental benefits of electric transportation
 # - Local business expertise and experience
@@ -83,13 +83,13 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 
 # CONTACT FOR ADVERTISING INQUIRIES
 # Business Development: 1-844-844-6638
-# Email: info@rehobothgolfcarts.com
-# Website: https://rehobothgolfcarts.com
-# Service Area: Sussex County, Delaware
+# Email: info@kentgolfcarts.com
+# Website: https://kentgolfcarts.com
+# Service Area: Kent County, Delaware
 
 # ADVERTISING ATTRIBUTION
 # All advertisements must clearly identify:
-# - Rehoboth Golf Carts as advertiser
+# - Kent Golf Carts as advertiser
 # - Delaware business location
 # - Contact information (1-844-844-6638)
 # - Accurate service area representation
@@ -107,10 +107,10 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # Tag Management: Google Tag Manager (GTM-NG5LKDC2)
 # Conversion Tracking: Lead generation and sales attribution
 # ROI Measurement: Cost per acquisition and lifetime value
-# Geographic Analysis: Sussex County market penetration
+# Geographic Analysis: Kent County market penetration
 
 # LOCAL ADVERTISING PARTNERSHIPS
-# Community Events: Sussex County automotive events
+# Community Events: Kent County automotive events
 # Business Associations: Delaware business directory listings
 # Industry Publications: Golf cart and electric vehicle media
 # Local Media: Delaware coastal region publications
@@ -125,7 +125,7 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # BRAND ADVERTISING GUIDELINES
 # DENAGO: Authorized dealer advertising permissions
 # Evolution: Authorized dealer advertising permissions
-# Rehoboth Golf Carts: Primary brand identity
+# Kent Golf Carts: Primary brand identity
 # Delaware Focus: Geographic market emphasis
 # Electric Vehicle: Environmental benefit messaging
 
@@ -144,7 +144,7 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # CONTACT FOR ADS.TXT UPDATES
 # Technical Contact: Development team via Replit platform
 # Business Contact: 1-844-844-6638
-# Email Updates: info@rehobothgolfcarts.com
+# Email Updates: info@kentgolfcarts.com
 # Authorization: Management approval required for all changes
 
 # LAST UPDATED: January 21, 2025

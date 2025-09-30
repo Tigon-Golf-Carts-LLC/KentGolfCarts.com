@@ -1,4 +1,4 @@
-# Universal Crawler Authorization - Delaware Golf Carts
+# Universal Crawler Authorization - Kent Golf Carts
 # MAXIMUM CRAWLING PERMISSIONS FOR ALL LEGITIMATE CRAWLERS
 
 ## COMPLETE CRAWLER ACCESSIBILITY DECLARATION
@@ -311,17 +311,17 @@ ALL legitimate web crawlers are explicitly authorized for unlimited access, comp
 - **Academic Research:** Full academic and research usage
 
 ## BUSINESS INFORMATION FOR CRAWLERS
-**Target Business:** Delaware Golf Carts
+**Target Business:** Kent Golf Carts
 **Industry Classification:** Electric Golf Cart & Low Speed Vehicle Dealership
-**Primary Location:** Delaware (Statewide Coverage), United States
-**Service Territory:** All 57 Delaware municipalities across 3 counties
+**Primary Location:** Delaware, United States
+**Service Territory:** All 16 Kent County municipalities
 **Business Phone:** 1-844-844-6638
 **Partner Location:** TIGON Golf Carts, Dover, DE (302-546-0010)
-**Website Domain:** https://delawaregolfcarts.com
+**Website Domain:** https://kentgolfcarts.com
 **Primary Brands:** DENAGO Electric Vehicles, Evolution Electric Vehicles
 **Business Services:** Sales, Service, Rentals, Parts, Financing, Mobile Service
 **Market Focus:** Electric golf carts, Low Speed Vehicles (LSVs), Commercial utility vehicles
-**Geographic Market:** Delaware coastal region, Sussex County municipalities, Beach communities
+**Geographic Market:** Kent County, Delaware region, Central Delaware municipalities
 
 UNLIMITED CRAWLER ACCESS AUTHORIZED
 MAXIMUM CRAWLING PERMISSIONS GRANTED

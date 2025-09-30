@@ -1,11 +1,11 @@
-# Humans.txt - Delaware Golf Carts
+# Humans.txt - Kent Golf Carts
 # The humans responsible for building this website
 
 /* TEAM */
 
 Business Owner & Operations Director
-Name: Delaware Golf Carts Management Team
-Location: Sussex County, Delaware, USA
+Name: Kent Golf Carts Management Team
+Location: Kent County, Delaware, USA
 Contact: 1-844-844-6638
 
 Web Development & Digital Strategy
@@ -37,10 +37,10 @@ IDE: Replit collaborative development environment
 
 /* BUSINESS INFORMATION */
 
-Company: Delaware Golf Carts
+Company: Kent Golf Carts
 Industry: Electric Golf Cart & Low Speed Vehicle Dealership
 Experience: 15+ years in automotive industry
-Service Area: All Delaware (57 municipalities across 3 counties)
+Service Area: Kent County, Delaware (16 municipalities)
 Specialties: DENAGO & Evolution Electric Vehicles
 Services: Sales, Service, Rentals, Parts, Financing, Mobile Service
 
@@ -49,11 +49,9 @@ Primary Brands:
 - Evolution Electric Vehicles (Classic, D5 Maverick, D6 Max series)
 
 Geographic Coverage:
-Bethany Beach, Bethel, Blades, Bridgeville, Dagsboro, Delmar, 
-Dewey Beach, Ellendale, Fenwick Island, Frankford, Georgetown, 
-Greenwood, Gumboro, Harbeson, Henlopen Acres, Laurel, Lewes, 
-Millsboro, Millville, Milton, Ocean View, Rehoboth Beach, 
-Seaford, Selbyville, South Bethany, and surrounding Delaware areas
+Dover, Smyrna, Harrington, Camden, Wyoming, Cheswold, Clayton, 
+Felton, Frederica, Hartly, Houston, Kenton, Magnolia, Marydel, 
+Viola, Woodside, and surrounding Kent County areas
 
 /* DEVELOPMENT APPROACH */
 
@@ -80,7 +78,7 @@ Forms: Proper labeling and error handling
 /* SEO & OPTIMIZATION */
 
 Search Engine Optimization: Comprehensive keyword targeting
-Local SEO: Sussex County municipality coverage
+Local SEO: Kent County municipality coverage
 Technical SEO: Structured data, sitemap.xml, robots.txt
 Performance: Optimized images, lazy loading, code splitting
 Analytics: Google Analytics 4 with enhanced e-commerce
@@ -112,7 +110,7 @@ comprehensive warranty support, and commitment to environmental
 sustainability through electric vehicle promotion.
 
 Customer Focus: Professional consultation, expert technical 
-support, and comprehensive service throughout Sussex County, 
+support, and comprehensive service throughout Kent County, 
 Delaware.
 
 /* CONTACT INFORMATION */
@@ -121,13 +119,13 @@ Primary Contact: 1-844-844-6638
 Partner Showroom: TIGON Golf Carts Dover, DE
 Address: 5158 N Dupont Hwy, Dover, DE 19901
 Phone: 302-546-0010
-Website: https://delawaregolfcarts.com
-Service Area: Sussex County, Delaware
-Coverage: All 27 municipalities
+Website: https://kentgolfcarts.com
+Service Area: Kent County, Delaware
+Coverage: All 16 municipalities
 
 /* SPECIAL THANKS */
 
-To the Sussex County, Delaware community for supporting 
+To the Kent County, Delaware community for supporting 
 local business and embracing sustainable transportation 
 solutions. To our customers who trust us with their golf 
 cart and low speed vehicle needs throughout the coastal 
@@ -158,7 +156,7 @@ vehicle technology and Delaware regulations.
 
 When you call us, you'll speak with knowledgeable professionals 
 who understand golf carts, electric vehicles, and the unique 
-needs of Sussex County, Delaware communities from the beaches 
+needs of Kent County, Delaware communities from the beaches 
 to the inland areas.
 
 Real humans. Real expertise. Real commitment to your satisfaction.

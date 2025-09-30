@@ -1,8 +1,8 @@
-# Accessibility Statement - Rehoboth Golf Carts
+# Accessibility Statement - Kent Golf Carts
 # Commitment to Digital Accessibility and Inclusive Design
 
 ## ACCESSIBILITY COMMITMENT
-Rehoboth Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users.
+Kent Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users.
 
 ## ACCESSIBILITY STANDARDS COMPLIANCE
 Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. These guidelines explain how to make web content more accessible for people with disabilities and user-friendly for everyone.
@@ -51,7 +51,7 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 ✓ Modal dialogs with appropriate focus management
 
 ## BUSINESS ACCESSIBILITY SERVICES
-Beyond our website, Rehoboth Golf Carts is committed to serving customers with disabilities:
+Beyond our website, Kent Golf Carts is committed to serving customers with disabilities:
 
 ### Physical Accessibility
 - Accessible vehicle entry and exit assistance
@@ -116,8 +116,8 @@ If you encounter any accessibility barriers on our website, please contact us:
 
 **Primary Contact:**
 - Phone: 1-844-844-6638
-- Email: accessibility@rehobothgolfcarts.com
-- Website: Contact form at https://rehobothgolfcarts.com/contact
+- Email: info@kentgolfcarts.com
+- Website: Contact form at https://kentgolfcarts.com/contact
 
 **Information to Include:**
 - Description of the accessibility barrier
@@ -198,7 +198,7 @@ If you encounter any accessibility barriers on our website, please contact us:
 - Participation in Delaware accessibility initiatives
 - Support for local disability advocacy organizations
 - Collaboration with assistive technology users
-- Feedback from Sussex County disability community
+- Feedback from Kent County disability community
 
 ## ACCESSIBILITY RESOURCES
 
@@ -206,7 +206,7 @@ If you encounter any accessibility barriers on our website, please contact us:
 - Web Content Accessibility Guidelines (WCAG): https://www.w3.org/WAI/WCAG21/
 - Americans with Disabilities Act: https://www.ada.gov/
 - Delaware Division for the Visually Impaired: State accessibility resources
-- Sussex County disability services directory
+- Kent County disability services directory
 
 ### Assistive Technology Support
 - Screen reader user guides and tips
@@ -215,11 +215,11 @@ If you encounter any accessibility barriers on our website, please contact us:
 - Mobile accessibility app recommendations
 
 ## BUSINESS CONTACT INFORMATION
-**Rehoboth Golf Carts**
+**Kent Golf Carts**
 - Primary Phone: 1-844-844-6638
-- Accessibility Email: accessibility@rehobothgolfcarts.com
-- Website: https://rehobothgolfcarts.com
-- Service Area: All 27 Sussex County, Delaware municipalities
+- Accessibility Email: info@kentgolfcarts.com
+- Website: https://kentgolfcarts.com
+- Service Area: All 16 Kent County, Delaware municipalities
 
 **Partner Location (TIGON Golf Carts):**
 - Address: 5158 N Dupont Hwy, Dover, DE 19901
@@ -236,7 +236,7 @@ This accessibility statement demonstrates our commitment to:
 ## STATEMENT UPDATES
 - **Last Updated:** January 21, 2025
 - **Review Schedule:** Quarterly updates
-- **Contact for Updates:** accessibility@rehobothgolfcarts.com
+- **Contact for Updates:** info@kentgolfcarts.com
 - **Version:** 1.0 - Initial accessibility statement
 
-We are committed to making continuous improvements to ensure our website and services are accessible to all users. Your feedback helps us identify areas for improvement and ensures we meet the diverse needs of the Sussex County, Delaware community we serve.
+We are committed to making continuous improvements to ensure our website and services are accessible to all users. Your feedback helps us identify areas for improvement and ensures we meet the diverse needs of the Kent County, Delaware community we serve.

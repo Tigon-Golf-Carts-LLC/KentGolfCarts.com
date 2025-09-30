@@ -1,4 +1,4 @@
-# Enhanced Comprehensive robots.txt for Delaware Golf Carts
+# Enhanced Comprehensive robots.txt for Kent Golf Carts
 # MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
 # Allow ALL search engines and bots with COMPLETE INDEXING PERMISSIONS
 
@@ -222,19 +222,19 @@ Allow: /
 Crawl-delay: 0
 
 # SITEMAP LOCATIONS
-Sitemap: https://delawaregolfcarts.com/sitemap.xml
-Sitemap: https://delawaregolfcarts.com/public/sitemap.xml
+Sitemap: https://kentgolfcarts.com/sitemap.xml
+Sitemap: https://kentgolfcarts.com/public/sitemap.xml
 
 # BUSINESS INFORMATION
-# Company: Delaware Golf Carts
+# Company: Kent Golf Carts
 # Industry: Electric Golf Carts & Low Speed Vehicles
-# Service Area: All Delaware Counties (New Castle, Kent, Sussex)
+# Service Area: Kent County, Delaware
 # Primary Brands: DENAGO, Evolution Electric Vehicles
-# Location: Delaware, serving all 57 municipalities statewide
+# Location: Delaware, serving all 16 municipalities in Kent County
 # Phone: 1-844-844-6638
-# Website: https://delawaregolfcarts.com
+# Website: https://kentgolfcarts.com
 # Analytics: Google Analytics G-DTDH7LVGPN, Google Tag Manager GTM-NG5LKDC2
-# Geographic Coverage: All 57 Delaware municipalities across 3 counties
+# Geographic Coverage: All 16 Kent County municipalities
 # Vehicle Inventory: 35+ DENAGO & Evolution models
 # Services: Sales, Rentals, Service, Parts, Financing
 # Special Features: Street-legal LSVs, Custom configurations, Mobile service
